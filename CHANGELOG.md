@@ -3,7 +3,9 @@
 The app has its own changelog in `shellylanman/CHANGELOG.md`. Up to 0.9.12 the app and the integration had the
 same version; since then the integration gets a new version only when it changes.
 
-## Unreleased
+## 1.2.0
+
+Works with ShellyLanMan 0.5.0 or newer (1.4.0 for the status *Certificate not trusted*); Home Assistant 2026.9 or newer.
 
 - **Status *Certificate not trusted***: ShellyLanMan 1.4.0 speaks HTTPS to Shellys with enhanced security (firmware 2.0+); one whose certificate waits for you gets this status (it showed as unknown).
 - *Add Shellys to Home Assistant* also offers such a device: it answers, and Home Assistant's Shelly integration does not check the certificate.
