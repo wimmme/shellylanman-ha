@@ -90,7 +90,7 @@ What you get:
 
 | Entity | |
 |---|---|
-| ShellyLanMan status (online / offline / password needed / error / not found / searching) | enabled |
+| ShellyLanMan status (online / offline / password needed / error / certificate not trusted / not found / searching) | enabled |
 | Last configuration backup, and a button *Back up configuration* | enabled |
 | Checklist items: eco mode, LED off, debug log, Bluetooth, access point, Wi-Fi roaming, static IP, range extender, automatic firmware update | disabled — switch on what you want to watch |
 | A device *ShellyLanMan*: devices online / offline / needing attention, version, *Scan the network again* | enabled |
@@ -252,6 +252,9 @@ automation:
 - **Status *Password needed***: ShellyLanMan has no (correct) password for that Shelly.
   Enter it in ShellyLanMan: *Login* on the device, or the default credentials under
   *Settings → Network*.
+- **Status *Certificate not trusted*** (ShellyLanMan 1.4.0 or newer): the Shelly speaks HTTPS
+  only (enhanced security, firmware 2.0+) and its certificate waits for you. In ShellyLanMan,
+  select it and press *Certificate…*; see *Settings → Security → Device certificates*.
 - **A Shelly is missing in *Add Shellys***: the dialog lists Wi-Fi Shellys that
   ShellyLanMan has identified and that are not in the Shelly integration. A Shelly you
   once *ignored* there stays hidden until you un-ignore it (*Settings → Devices &
