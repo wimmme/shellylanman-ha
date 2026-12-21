@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.4.0
+
+Runs ShellyLanMan 1.4.0.
+
+- Shellys that speak HTTPS only (firmware 2.0 and newer with enhanced security) work: ShellyLanMan notices it by
+  itself. *Settings → Security → Device certificates*: trust a certificate the first time it is seen (on by default)
+  or through your own CA; a changed certificate always waits for you (*Certificate…* on the Devices page).
+- A Shelly locked after wrong passwords (*Too Many Requests*) shows as *not logged* and is asked less and less often,
+  so it no longer stays locked for your own login.
+- New devices from ShellyScanner 1.3.5 beta: Shelly Nolu Floor, Mosaic, Hexo, Trigon, Bars and the IR Controller.
+- A restore also sets RPC over UDP and the web interface's data.
+
+All changes: [ShellyLanMan changelog](https://github.com/wimmme/shellylanman/blob/main/CHANGELOG.md).
+
 ## 1.3.0
 
 Runs ShellyLanMan 1.3.0.
