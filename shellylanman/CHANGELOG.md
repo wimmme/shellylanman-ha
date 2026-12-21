@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.2
+
+Runs ShellyLanMan 1.4.2.
+
+- Newer Shelly Pro 3EM units (Pro 3EM with Matter) are recognised instead of showing as *Generic G2*.
+
+All changes: [ShellyLanMan changelog](https://github.com/wimmme/shellylanman/blob/main/CHANGELOG.md).
+
 ## 1.4.1
 
 Runs ShellyLanMan 1.4.1.
