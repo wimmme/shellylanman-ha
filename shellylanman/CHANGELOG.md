@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.1
+
+Runs ShellyLanMan 1.4.1.
+
+- Library updates (WebSocket library and TypeScript); nothing else changes.
+
+All changes: [ShellyLanMan changelog](https://github.com/wimmme/shellylanman/blob/main/CHANGELOG.md).
+
 ## 1.4.0
 
 Runs ShellyLanMan 1.4.0.
