@@ -100,7 +100,7 @@ def candidates(hass: HomeAssistant, devices: dict[str, dict[str, Any]]) -> list[
             state = DISCOVERED
         elif flow and flow.get("step_id") == STEP_CREDENTIALS:
             state = PASSWORD
-        elif status in ("online", "login", "reading"):
+        elif status in ("online", "login", "reading", "certificate"):  # reachable; Home Assistant does not check the certificate
             state = MISSED
         else:
             state = OFFLINE

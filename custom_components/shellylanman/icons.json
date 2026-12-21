@@ -9,6 +9,7 @@
           "login": "mdi:lock-alert",
           "reading": "mdi:lan-pending",
           "error": "mdi:alert-circle",
+          "certificate": "mdi:certificate-outline",
           "ghost": "mdi:archive-outline",
           "searching": "mdi:magnify"
         }

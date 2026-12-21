@@ -66,6 +66,7 @@
           "login": "Password necessaria",
           "reading": "Lettura",
           "error": "Errore",
+          "certificate": "Certificato non attendibile",
           "ghost": "Non trovato (archivio)",
           "searching": "Ricerca"
         }

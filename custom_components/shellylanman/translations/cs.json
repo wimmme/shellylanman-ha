@@ -66,6 +66,7 @@
           "login": "Je potřeba heslo",
           "reading": "Načítá se",
           "error": "Chyba",
+          "certificate": "Certifikát není důvěryhodný",
           "ghost": "Nenalezeno (archiv)",
           "searching": "Vyhledává se"
         }

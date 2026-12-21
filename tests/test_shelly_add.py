@@ -160,3 +160,12 @@ async def test_repair_flow_adds(hass: HomeAssistant, aioclient_mock: AiohttpClie
     result = await flow.async_step_add({"devices": ["AABBCC0000B2"]})
     assert result["step_id"] == "result" and result["description_placeholders"]["added"] == "1"
     assert "AABBCC0000B2" in _shelly_ids(hass)
+
+
+async def test_https_device_waiting_for_its_certificate_is_addable(hass: HomeAssistant) -> None:
+    """Status certificate (ShellyLanMan 1.4.0): the device answers, Home Assistant does not check the certificate."""
+    from custom_components.shellylanman.shelly_add import MISSED, candidates
+
+    dev = {"id": "AABBCC0000F7", "name": "Gate", "hostname": "shellyplugsg3-aabbcc0000f7", "gen": "3", "ip": "192.0.2.7", "port": 80, "status": "certificate", "https": True}
+    (c,) = candidates(hass, {dev["id"]: dev})
+    assert c.state == MISSED and c.port == 80

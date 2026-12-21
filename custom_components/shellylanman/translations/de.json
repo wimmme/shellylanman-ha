@@ -66,6 +66,7 @@
           "login": "Passwort nötig",
           "reading": "Wird gelesen",
           "error": "Fehler",
+          "certificate": "Zertifikat nicht vertraut",
           "ghost": "Nicht gefunden (Archiv)",
           "searching": "Wird gesucht"
         }

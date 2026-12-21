@@ -158,3 +158,15 @@ async def test_add_dialog_edges(hass: HomeAssistant, aioclient_mock: AiohttpClie
     assert "Pump (192.0.2.1): not added (cannot_connect)" in result["description_placeholders"]["details"]
     result = await flow.async_step_result({})
     assert result["type"] == "create_entry"
+
+
+async def test_status_certificate(hass: HomeAssistant, aioclient_mock: AiohttpClientMocker, entry: MockConfigEntry) -> None:
+    """ShellyLanMan 1.4.0's status for an HTTPS device whose certificate waits for the user."""
+    before = DEVICES[0]["status"]
+    DEVICES[0]["status"] = "certificate"
+    try:
+        mock_shellylanman(aioclient_mock)
+        await _setup(hass, entry)
+    finally:
+        DEVICES[0]["status"] = before
+    assert hass.states.get(_entity_id(hass, "sensor", "ECE334F95020-status")).state == "certificate"

@@ -66,6 +66,7 @@
           "login": "Se necesita contraseña",
           "reading": "Leyendo",
           "error": "Error",
+          "certificate": "Certificado no aceptado",
           "ghost": "No encontrado (archivo)",
           "searching": "Buscando"
         }

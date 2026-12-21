@@ -66,6 +66,7 @@
           "login": "Mot de passe requis",
           "reading": "Lecture",
           "error": "Erreur",
+          "certificate": "Certificat non approuvé",
           "ghost": "Introuvable (archive)",
           "searching": "Recherche"
         }

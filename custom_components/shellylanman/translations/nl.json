@@ -66,6 +66,7 @@
           "login": "Wachtwoord nodig",
           "reading": "Bezig met lezen",
           "error": "Fout",
+          "certificate": "Certificaat niet vertrouwd",
           "ghost": "Niet gevonden (archief)",
           "searching": "Zoeken"
         }

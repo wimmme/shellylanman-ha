@@ -66,6 +66,7 @@
           "login": "需要密码",
           "reading": "读取中",
           "error": "错误",
+          "certificate": "证书未受信任",
           "ghost": "未找到（归档）",
           "searching": "搜索中"
         }
